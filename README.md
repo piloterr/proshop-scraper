@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Proshop Product API](#proshop-product-api) | `/v2/proshop/product` | 1 | Read one proshop.dk product page. Flat JSON with DKK price, EAN, specs, and stock text. |
-| [Proshop Search API](#proshop-search-api) | `/v2/proshop/search` | 1 | Search proshop.dk by keyword or search URL. Returns product cards with DKK prices and pagination. |
+| [Proshop Product API](#proshop-product-api) | `/v2/proshop/product` | 100 | Read one proshop.dk product page. Flat JSON with DKK price, EAN, specs, and stock text. |
+| [Proshop Search API](#proshop-search-api) | `/v2/proshop/search` | 100 | Search proshop.dk by keyword or search URL. Returns product cards with DKK prices and pagination. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one proshop.dk product page. Flat JSON with DKK price, EAN, specs, and stock text.
 
-`GET | POST https://api.piloterr.com/v2/proshop/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/proshop/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -217,7 +217,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search proshop.dk by keyword or search URL. Returns product cards with DKK prices and pagination.
 
-`GET | POST https://api.piloterr.com/v2/proshop/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/proshop/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -399,7 +399,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/proshop/product` **1**, `/v2/proshop/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/proshop/product` **100**, `/v2/proshop/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Proshop API return?
 
