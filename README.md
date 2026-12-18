@@ -8,14 +8,14 @@
 
 The **Piloterr Proshop Scraper API** lets you extract public data from Proshop as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Proshop Product API** — Read one proshop.dk product page.
+- **Proshop Product API** — Proshop product API: read one proshop.dk product by id or URL, with the price in DKK, EAN, specifications and stock status.
 - **Proshop Search API** — Search proshop.dk by keyword or search URL.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Proshop Product API](#proshop-product-api) | `/v2/proshop/product` | 100 | Read one proshop.dk product page. Flat JSON with DKK price, EAN, specs, and stock text. |
+| [Proshop Product API](#proshop-product-api) | `/v2/proshop/product` | 100 | Proshop product API |
 | [Proshop Search API](#proshop-search-api) | `/v2/proshop/search` | 100 | Search proshop.dk by keyword or search URL. Returns product cards with DKK prices and pagination. |
 
 ## Table of contents
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Proshop Product API
 
-Read one proshop.dk product page. Flat JSON with DKK price, EAN, specs, and stock text.
+Proshop product API: read one proshop.dk product by id or URL, with the price in DKK, EAN, specifications and stock status.
 
 `GET | POST https://api.piloterr.com/v2/proshop/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
