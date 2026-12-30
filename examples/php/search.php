@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'ssd',
+    'query' => 'samsung 990 pro',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/proshop/search?' . $params);

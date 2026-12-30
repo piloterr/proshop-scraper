@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "ssd")
+	params.Set("query", "samsung 990 pro")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/proshop/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
